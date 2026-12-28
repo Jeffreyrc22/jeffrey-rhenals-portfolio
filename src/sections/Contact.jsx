@@ -4,12 +4,23 @@ import { profile } from "../data/portfolio";
 import { Arrow } from "../components/Arrow";
 export function Contact() {
   const [status, setStatus] = useState("idle");
+  const [fallbackHref, setFallbackHref] = useState(`mailto:${profile.email}`);
   async function sendMessage(event) {
     event.preventDefault();
     if (status === "sending") return;
     const form = event.currentTarget;
     const fields = new FormData(form);
     if (fields.get("_honey")) return;
+    const name = String(fields.get("name") || "").trim();
+    const email = String(fields.get("email") || "").trim();
+    const message = String(fields.get("message") || "").trim();
+    setFallbackHref(
+      `mailto:${profile.email}?subject=${encodeURIComponent(
+        `Contacto desde el portafolio — ${name}`,
+      )}&body=${encodeURIComponent(
+        `${message}\n\n— ${name} (${email})`,
+      )}`,
+    );
     setStatus("sending");
     try {
       const response = await fetch(
@@ -20,8 +31,11 @@ export function Contact() {
             "Content-Type": "application/json",
             Accept: "application/json",
           },
-          body: JSON.stringify(Object.fromEntries(fields)),
-          signal: AbortSignal.timeout(20000),
+          body: JSON.stringify({
+            ...Object.fromEntries(fields),
+            _captcha: "false",
+          }),
+          signal: AbortSignal.timeout(100000),
         },
       );
       const result = await response.json();
@@ -128,11 +142,19 @@ export function Contact() {
               <Arrow diagonal />
             </button>
             <p className="form-feedback" role="status" aria-live="polite">
-              {status === "success"
-                ? "El servicio ha recibido tu mensaje. Gracias por escribirme."
-                : status === "error"
-                  ? "No se pudo confirmar el envío. Conservamos tu mensaje; puedes reintentar o escribirme directamente por correo."
-                  : ""}
+              {status === "success" ? (
+                "El servicio ha recibido tu mensaje. Gracias por escribirme."
+              ) : status === "error" ? (
+                <>
+                  No se pudo confirmar el envío. Conservamos tu mensaje; puedes
+                  reintentar o{" "}
+                  <a href={fallbackHref}>enviarlo directamente por correo</a>.
+                </>
+              ) : status === "sending" ? (
+                "El envío puede tardar hasta un minuto. No cierres esta página."
+              ) : (
+                ""
+              )}
             </p>
           </form>
         </div>

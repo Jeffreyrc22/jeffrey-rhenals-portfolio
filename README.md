@@ -31,10 +31,10 @@ Cada proyecto mantiene su frontend, API, base de datos, scripts y documentación
 
 ## Proyectos publicados
 
-- AURUM Coffee: https://aurum-coffee-pxik.onrender.com — código: https://github.com/Jeffreyrc22/aurum-coffee
-- LogiCore: https://logicore-p1nx.onrender.com — código: https://github.com/Jeffreyrc22/logicore
+- AURUM Coffee: https://aurum-coffee-rho.vercel.app — código: https://github.com/Jeffreyrc22/aurum-coffee
+- LogiCore: https://logicore-nine.vercel.app — código: https://github.com/Jeffreyrc22/logicore
 
-Ambos se ejecutan en Render con PostgreSQL en Neon. Las instancias gratuitas pueden tardar en responder después de estar inactivas. AURUM no realiza cobros ni envíos reales. LogiCore requiere una cuenta autorizada; no se publican credenciales administrativas.
+Los frontends estáticos se sirven en Vercel y las API en Render con PostgreSQL en Neon. Las instancias gratuitas de Render pueden tardar en responder tras la inactividad; la interfaz muestra el estado de conexión mientras tanto. AURUM no realiza cobros ni envíos reales. LogiCore requiere una cuenta autorizada; no se publican credenciales administrativas.
 
 El formulario utiliza FormSubmit para enviar a jeffreyrc20@gmail.com. La aceptación del proveedor se comprobó; la entrega en el buzón y su activación deben confirmarse por el destinatario. También se ofrece un enlace de correo directo.
 

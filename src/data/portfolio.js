@@ -7,7 +7,7 @@ export const profile = {
 export const projects = [
   {
     id: "aurum",
-    liveUrl: "https://aurum-coffee-pxik.onrender.com",
+    liveUrl: "https://aurum-coffee-rho.vercel.app",
     repository: "https://github.com/Jeffreyrc22/aurum-coffee",
     number: "01",
     name: "AURUM Coffee",
@@ -30,7 +30,7 @@ export const projects = [
   },
   {
     id: "logicore",
-    liveUrl: "https://logicore-p1nx.onrender.com",
+    liveUrl: "https://logicore-nine.vercel.app",
     repository: "https://github.com/Jeffreyrc22/logicore",
     number: "02",
     name: "LogiCore",

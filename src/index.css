@@ -1285,6 +1285,11 @@ h2 em {
 .form-feedback:not(:empty) {
   margin-top: 16px;
 }
+.form-feedback a {
+  color: #e3f0df;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .contact-form button {
   cursor: pointer;
   font: inherit;
