@@ -23,21 +23,20 @@ export function Contact() {
     );
     setStatus("sending");
     try {
-      const response = await fetch(
-        `https://formsubmit.co/ajax/${profile.email}`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            ...Object.fromEntries(fields),
-            _captcha: "false",
-          }),
-          signal: AbortSignal.timeout(100000),
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
         },
-      );
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _honey: fields.get("_honey"),
+        }),
+        signal: AbortSignal.timeout(15000),
+      });
       const result = await response.json();
       if (
         !response.ok ||
@@ -151,7 +150,7 @@ export function Contact() {
                   <a href={fallbackHref}>enviarlo directamente por correo</a>.
                 </>
               ) : status === "sending" ? (
-                "El envío puede tardar hasta un minuto. No cierres esta página."
+                "Normalmente tarda solo unos segundos."
               ) : (
                 ""
               )}

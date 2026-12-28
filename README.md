@@ -36,7 +36,7 @@ Cada proyecto mantiene su frontend, API, base de datos, scripts y documentación
 
 Los frontends estáticos se sirven en Vercel y las API en Render con PostgreSQL en Neon. Las instancias gratuitas de Render pueden tardar en responder tras la inactividad; la interfaz muestra el estado de conexión mientras tanto. AURUM no realiza cobros ni envíos reales. LogiCore requiere una cuenta autorizada; no se publican credenciales administrativas.
 
-El formulario utiliza FormSubmit para enviar a jeffreyrc20@gmail.com. La aceptación del proveedor se comprobó; la entrega en el buzón y su activación deben confirmarse por el destinatario. También se ofrece un enlace de correo directo.
+El formulario envía a `/api/contact` (Vercel Function) y este entrega el mensaje con Resend a jeffreyrc20@gmail.com. Requiere `RESEND_API_KEY` en las variables de entorno de Vercel; `CONTACT_FROM` y `CONTACT_TO` son opcionales. Si el envío falla, se ofrece un enlace de correo directo con el mensaje precargado.
 
 ## Publicación y comprobaciones
 
