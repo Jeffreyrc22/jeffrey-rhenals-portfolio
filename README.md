@@ -31,6 +31,7 @@ Cada proyecto mantiene su frontend, API, base de datos, scripts y documentación
 
 ## Proyectos publicados
 
+- KDOSH — Estética y Belleza: https://www.kdoshestetica.com/ — código: https://github.com/Jeffreyrc22/KDOSH
 - AURUM Coffee: https://aurum-coffee-rho.vercel.app — código: https://github.com/Jeffreyrc22/aurum-coffee
 - LogiCore: https://logicore-nine.vercel.app — código: https://github.com/Jeffreyrc22/logicore
 

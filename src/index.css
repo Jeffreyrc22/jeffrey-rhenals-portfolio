@@ -396,6 +396,12 @@ h2 em {
 .logicore .project-preview > img {
   border-color: #263135;
 }
+.kdosh .project-preview {
+  background: #17130f;
+}
+.kdosh .project-preview > img {
+  border-color: #17130f;
+}
 .preview-label {
   position: absolute;
   left: 23px;

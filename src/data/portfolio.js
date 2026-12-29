@@ -6,10 +6,35 @@ export const profile = {
 };
 export const projects = [
   {
+    id: "kdosh",
+    liveUrl: "https://www.kdoshestetica.com/",
+    repository: "https://github.com/Jeffreyrc22/KDOSH",
+    number: "01",
+    name: "KDOSH — Estética y Belleza",
+    category: "Sitio web",
+    kind: "FULL-STACK",
+    subtitle: "Una presencia digital moderna para una marca de estética y belleza.",
+    description:
+      "Diseñé y desarrollé un sitio web profesional para KDOSH, una marca de estética y belleza especializada en cuidado de la piel y tratamientos cosméticos. El proyecto se centra en crear una presencia digital moderna, presentar los servicios de forma profesional y ofrecer a los clientes potenciales una manera accesible de conectar con el negocio.",
+    image: "/projects/kdosh.jpg",
+    illustration: false,
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    challenge:
+      "La marca necesitaba una presencia digital profesional que comunicara con claridad sus tratamientos de cuidado de la piel y cosméticos, y que facilitara a los clientes potenciales ponerse en contacto.",
+    decisions: [
+      "Sitio construido con Next.js, React y TypeScript, y Tailwind CSS para una interfaz adaptable alineada con la marca.",
+      "Rutas independientes para tratamientos, tecnología, promociones y contacto, con una agenda de valoración accesible.",
+      "Llamados a la acción directos a WhatsApp para conectar con clientes potenciales.",
+      "Despliegue en producción con el dominio y la identidad visual de la marca.",
+    ],
+    scope:
+      "Sitio web publicado en producción: inicio, tratamientos por categoría (faciales, corporales, láser y postoperatorios), tecnología, promociones, contacto y agenda de valoración, además de preguntas frecuentes, política de privacidad y términos y condiciones.",
+  },
+  {
     id: "aurum",
     liveUrl: "https://aurum-coffee-rho.vercel.app",
     repository: "https://github.com/Jeffreyrc22/aurum-coffee",
-    number: "01",
+    number: "02",
     name: "AURUM Coffee",
     category: "E-commerce",
     subtitle:
@@ -32,7 +57,7 @@ export const projects = [
     id: "logicore",
     liveUrl: "https://logicore-nine.vercel.app",
     repository: "https://github.com/Jeffreyrc22/logicore",
-    number: "02",
+    number: "03",
     name: "LogiCore",
     category: "Operaciones",
     subtitle:
@@ -53,7 +78,7 @@ export const projects = [
   },
   {
     id: "rotary",
-    number: "03",
+    number: "04",
     name: "Imagen Pública Rotary Zona 25A",
     category: "Sitio institucional",
     kind: "FRONTEND",
@@ -68,7 +93,7 @@ export const projects = [
   },
   {
     id: "personality",
-    number: "04",
+    number: "05",
     name: "Test de personalidad — 38° Lab",
     category: "Interfaz de acceso",
     kind: "FRONTEND",

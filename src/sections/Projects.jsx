@@ -8,14 +8,15 @@ export function Projects() {
         <div>
           <p className="eyebrow">01 / TRABAJO SELECCIONADO</p>
           <h2>
-            Cuatro proyectos.
+            Cinco proyectos.
             <br />
             <em>Problemas distintos.</em>
           </h2>
         </div>
         <p>
-          Comercio electrónico, gestión logística, comunicación institucional
-          y experiencias de acceso. Distintos problemas, un mismo cuidado por el detalle.
+          Comercio electrónico, gestión logística, estética y belleza,
+          comunicación institucional y experiencias de acceso. Distintos
+          problemas, un mismo cuidado por el detalle.
         </p>
       </div>
       <div className="project-list">
